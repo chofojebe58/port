@@ -22,3 +22,9 @@ The form opens the visitor's email application with a prefilled message addresse
 
 ## Deploy
 Import this repository into your own Vercel account as a static site. Add the portrait at `images/profile-photo.jpg` before deployment.
+
+## Add your CV
+Put your CV in the project folder and name it `cv.pdf` so the Download CV button works.
+
+## Share preview
+After deploying, change `og:image` in `index.html` to the full URL of the image, e.g. `https://your-site.com/images/lunora-preview.jpg`, so WhatsApp and LinkedIn show it.
